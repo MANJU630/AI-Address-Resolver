@@ -44,4 +44,4 @@ PINCODE_DATA_PATH = "data/pincode.csv"
 
 APP_NAME = "AI Address Intelligence"
 
-DEBUG = True
+DEBUG = False
